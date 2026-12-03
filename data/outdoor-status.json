@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T07:47:08-06:00",
+ "generated_at": "2026-12-03T08:17:08-06:00",
  "meaning": "heat and sun planning bands for a person at the place, from the hourly forecast and an assumed sun profile; not a water, access, or safety claim and never a creek flow colour",
  "date": "2026-12-03",
  "sunrise": "07:11",
@@ -8,18 +8,18 @@
   {
    "id": "twin-falls",
    "name": "Twin Falls",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
-    "midday": "VETO",
-    "evening": "Green"
+    "early": "VETO",
+    "midday": "Green",
+    "evening": "VETO"
    },
    "best_block": [
-    "11:00",
-    "18:00"
+    "08:00",
+    "17:00"
    ],
-   "reason": "early window Green; best block 11:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window VETO; best block 08:00-17:00; early VETO, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -33,18 +33,18 @@
   {
    "id": "hill-of-life",
    "name": "Hill of Life",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
-    "midday": "Green",
-    "evening": "Green"
+    "early": "VETO",
+    "midday": "VETO",
+    "evening": "VETO"
    },
    "best_block": [
-    "07:00",
-    "18:00"
+    "08:00",
+    "13:00"
    ],
-   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window VETO; best block 08:00-13:00; early VETO, midday VETO, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -58,18 +58,18 @@
   {
    "id": "sculpture-falls",
    "name": "Sculpture Falls",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
-    "midday": "VETO",
-    "evening": "Green"
+    "early": "VETO",
+    "midday": "Green",
+    "evening": "VETO"
    },
    "best_block": [
-    "11:00",
-    "18:00"
+    "08:00",
+    "17:00"
    ],
-   "reason": "early window Green; best block 11:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window VETO; best block 08:00-17:00; early VETO, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -88,13 +88,13 @@
    "by_window": {
     "early": "VETO",
     "midday": "VETO",
-    "evening": "VETO"
+    "evening": "Green"
    },
    "best_block": [
     "11:00",
-    "17:00"
+    "18:00"
    ],
-   "reason": "early window VETO; best block 11:00-17:00; early VETO, midday VETO, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -108,18 +108,18 @@
   {
    "id": "campbells-hole",
    "name": "Campbell\u2019s Hole",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
-    "midday": "VETO",
-    "evening": "Green"
+    "early": "Green",
+    "midday": "Green",
+    "evening": "VETO"
    },
    "best_block": [
-    "11:00",
-    "18:00"
+    "07:00",
+    "17:00"
    ],
-   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -133,18 +133,18 @@
   {
    "id": "the-flats",
    "name": "The Flats",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
-    "midday": "VETO",
-    "evening": "Green"
+    "early": "Green",
+    "midday": "Green",
+    "evening": "VETO"
    },
    "best_block": [
-    "11:00",
-    "18:00"
+    "07:00",
+    "17:00"
    ],
-   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -162,14 +162,14 @@
    "status_window": "early",
    "by_window": {
     "early": "Green",
-    "midday": "VETO",
+    "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
     "07:00",
-    "14:00"
+    "18:00"
    ],
-   "reason": "early window Green; best block 07:00-14:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -183,18 +183,18 @@
   {
    "id": "barton-springs",
    "name": "Barton Springs Pool",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
-    "midday": "VETO",
-    "evening": "Green"
+    "early": "Green",
+    "midday": "Yellow",
+    "evening": "VETO"
    },
    "best_block": [
-    "11:00",
-    "18:00"
+    "07:00",
+    "17:00"
    ],
-   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Yellow, evening VETO; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -208,6 +208,131 @@
   {
    "id": "shoal-creek",
    "name": "Shoal Creek \u2014 W 12th context",
+   "status": "Green",
+   "status_window": "early",
+   "by_window": {
+    "early": "Green",
+    "midday": "VETO",
+    "evening": "Green"
+   },
+   "best_block": [
+    "11:00",
+    "18:00"
+   ],
+   "reason": "early window Green; best block 11:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
+   "hazard_notice": "not checked",
+   "observed_at": "2026-12-03T07:00-06:00",
+   "valid_until": "2026-12-03T17:00-06:00",
+   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
+   "forecast_cell": {
+    "lat": 30.269146,
+    "lon": -97.75338
+   }
+  },
+  {
+   "id": "blunn-big-stacey",
+   "name": "Blunn Creek by Big Stacey Pool",
+   "status": "VETO",
+   "status_window": "early",
+   "by_window": {
+    "early": "VETO",
+    "midday": "VETO",
+    "evening": "Green"
+   },
+   "best_block": [
+    "11:00",
+    "18:00"
+   ],
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
+   "hazard_notice": "not checked",
+   "observed_at": "2026-12-03T07:00-06:00",
+   "valid_until": "2026-12-03T17:00-06:00",
+   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
+   "forecast_cell": {
+    "lat": 30.24244,
+    "lon": -97.753296
+   }
+  },
+  {
+   "id": "blunn-little-stacey",
+   "name": "Blunn Creek behind Little Stacey Park",
+   "status": "VETO",
+   "status_window": "early",
+   "by_window": {
+    "early": "VETO",
+    "midday": "VETO",
+    "evening": "Green"
+   },
+   "best_block": [
+    "11:00",
+    "18:00"
+   ],
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
+   "hazard_notice": "not checked",
+   "observed_at": "2026-12-03T07:00-06:00",
+   "valid_until": "2026-12-03T17:00-06:00",
+   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
+   "forecast_cell": {
+    "lat": 30.24244,
+    "lon": -97.753296
+   }
+  },
+  {
+   "id": "mckinney-upper",
+   "name": "McKinney Falls \u2014 Upper Falls",
+   "status": "VETO",
+   "status_window": "early",
+   "by_window": {
+    "early": "VETO",
+    "midday": "VETO",
+    "evening": "Green"
+   },
+   "best_block": [
+    "11:00",
+    "18:00"
+   ],
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
+   "hazard_notice": "not checked",
+   "observed_at": "2026-12-03T07:00-06:00",
+   "valid_until": "2026-12-03T17:00-06:00",
+   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
+   "forecast_cell": {
+    "lat": 30.189095,
+    "lon": -97.72224
+   }
+  },
+  {
+   "id": "mckinney-lower",
+   "name": "McKinney Falls \u2014 Lower Falls",
+   "status": "VETO",
+   "status_window": "early",
+   "by_window": {
+    "early": "VETO",
+    "midday": "VETO",
+    "evening": "Green"
+   },
+   "best_block": [
+    "11:00",
+    "18:00"
+   ],
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
+   "hazard_notice": "not checked",
+   "observed_at": "2026-12-03T07:00-06:00",
+   "valid_until": "2026-12-03T17:00-06:00",
+   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
+   "forecast_cell": {
+    "lat": 30.189095,
+    "lon": -97.72224
+   }
+  },
+  {
+   "id": "williamson-creek",
+   "name": "Williamson Creek \u2014 location unresolved",
    "status": "VETO",
    "status_window": "early",
    "by_window": {
@@ -226,131 +351,6 @@
    "valid_until": "2026-12-03T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
-    "lat": 30.269146,
-    "lon": -97.75338
-   }
-  },
-  {
-   "id": "blunn-big-stacey",
-   "name": "Blunn Creek by Big Stacey Pool",
-   "status": "VETO",
-   "status_window": "early",
-   "by_window": {
-    "early": "VETO",
-    "midday": "Green",
-    "evening": "Green"
-   },
-   "best_block": [
-    "08:00",
-    "18:00"
-   ],
-   "reason": "early window VETO; best block 08:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
-   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
-   "hazard_notice": "not checked",
-   "observed_at": "2026-12-03T07:00-06:00",
-   "valid_until": "2026-12-03T17:00-06:00",
-   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
-   "forecast_cell": {
-    "lat": 30.24244,
-    "lon": -97.753296
-   }
-  },
-  {
-   "id": "blunn-little-stacey",
-   "name": "Blunn Creek behind Little Stacey Park",
-   "status": "VETO",
-   "status_window": "early",
-   "by_window": {
-    "early": "VETO",
-    "midday": "Green",
-    "evening": "Green"
-   },
-   "best_block": [
-    "08:00",
-    "18:00"
-   ],
-   "reason": "early window VETO; best block 08:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
-   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
-   "hazard_notice": "not checked",
-   "observed_at": "2026-12-03T07:00-06:00",
-   "valid_until": "2026-12-03T17:00-06:00",
-   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
-   "forecast_cell": {
-    "lat": 30.24244,
-    "lon": -97.753296
-   }
-  },
-  {
-   "id": "mckinney-upper",
-   "name": "McKinney Falls \u2014 Upper Falls",
-   "status": "Green",
-   "status_window": "early",
-   "by_window": {
-    "early": "Green",
-    "midday": "VETO",
-    "evening": "Green"
-   },
-   "best_block": [
-    "11:00",
-    "15:00"
-   ],
-   "reason": "early window Green; best block 11:00-15:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
-   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
-   "hazard_notice": "not checked",
-   "observed_at": "2026-12-03T07:00-06:00",
-   "valid_until": "2026-12-03T17:00-06:00",
-   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
-   "forecast_cell": {
-    "lat": 30.189095,
-    "lon": -97.72224
-   }
-  },
-  {
-   "id": "mckinney-lower",
-   "name": "McKinney Falls \u2014 Lower Falls",
-   "status": "Green",
-   "status_window": "early",
-   "by_window": {
-    "early": "Green",
-    "midday": "VETO",
-    "evening": "Green"
-   },
-   "best_block": [
-    "11:00",
-    "15:00"
-   ],
-   "reason": "early window Green; best block 11:00-15:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
-   "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
-   "hazard_notice": "not checked",
-   "observed_at": "2026-12-03T07:00-06:00",
-   "valid_until": "2026-12-03T17:00-06:00",
-   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
-   "forecast_cell": {
-    "lat": 30.189095,
-    "lon": -97.72224
-   }
-  },
-  {
-   "id": "williamson-creek",
-   "name": "Williamson Creek \u2014 location unresolved",
-   "status": "Green",
-   "status_window": "early",
-   "by_window": {
-    "early": "Green",
-    "midday": "VETO",
-    "evening": "Green"
-   },
-   "best_block": [
-    "11:00",
-    "15:00"
-   ],
-   "reason": "early window Green; best block 11:00-15:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
-   "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
-   "hazard_notice": "not checked",
-   "observed_at": "2026-12-03T07:00-06:00",
-   "valid_until": "2026-12-03T17:00-06:00",
-   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
-   "forecast_cell": {
     "lat": 30.162403,
     "lon": -97.72216
    }
@@ -358,18 +358,18 @@
   {
    "id": "walnut-domain",
    "name": "Walnut Creek by the Domain",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
-    "midday": "VETO",
-    "evening": "Green"
+    "early": "VETO",
+    "midday": "Green",
+    "evening": "VETO"
    },
    "best_block": [
-    "14:00",
-    "18:00"
+    "08:00",
+    "17:00"
    ],
-   "reason": "early window Green; best block 14:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "reason": "early window VETO; best block 08:00-17:00; early VETO, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -387,14 +387,14 @@
    "status_window": "early",
    "by_window": {
     "early": "Green",
-    "midday": "VETO",
+    "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
     "07:00",
-    "14:00"
+    "18:00"
    ],
-   "reason": "early window Green; best block 07:00-14:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -412,14 +412,14 @@
    "status_window": "early",
    "by_window": {
     "early": "Green",
-    "midday": "VETO",
+    "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
     "07:00",
-    "14:00"
+    "18:00"
    ],
-   "reason": "early window Green; best block 07:00-14:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 90 min",
+   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -537,14 +537,14 @@
    "status_window": "early",
    "by_window": {
     "early": "VETO",
-    "midday": "VETO",
+    "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
-    "13:00",
+    "10:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 13:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window VETO; best block 10:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -558,18 +558,18 @@
   {
    "id": "blanco-state-park",
    "name": "Blanco State Park swimming area",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
+    "early": "Green",
     "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
-    "09:00",
+    "07:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 09:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -608,18 +608,18 @@
   {
    "id": "south-llano",
    "name": "South Llano River State Park",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
+    "early": "VETO",
     "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
-    "07:00",
+    "09:00",
     "18:00"
    ],
-   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window VETO; best block 09:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -641,10 +641,10 @@
     "evening": "Green"
    },
    "best_block": [
-    "07:00",
-    "12:00"
+    "12:00",
+    "18:00"
    ],
-   "reason": "early window Green; best block 07:00-12:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 12:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -658,18 +658,18 @@
   {
    "id": "garner-frio",
    "name": "Garner State Park \u2014 Frio River",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
+    "early": "Green",
     "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
-    "08:00",
+    "07:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 08:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -683,18 +683,18 @@
   {
    "id": "comal-prince-solms",
    "name": "Comal River \u2014 Prince Solms Park / Tube Chute reach",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
+    "early": "Green",
     "midday": "VETO",
     "evening": "Green"
    },
    "best_block": [
-    "12:00",
+    "13:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 12:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 13:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -708,18 +708,18 @@
   {
    "id": "guadalupe-cypress-bend",
    "name": "Guadalupe River \u2014 Cypress Bend Park reach",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
+    "early": "Green",
     "midday": "VETO",
     "evening": "Green"
    },
    "best_block": [
-    "12:00",
+    "13:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 12:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 13:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -733,18 +733,18 @@
   {
    "id": "guadalupe-river-acres",
    "name": "Guadalupe River \u2014 River Acres Park reach",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
+    "early": "Green",
     "midday": "VETO",
     "evening": "Green"
    },
    "best_block": [
-    "12:00",
+    "13:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 12:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 13:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -762,14 +762,14 @@
    "status_window": "early",
    "by_window": {
     "early": "Green",
-    "midday": "Yellow",
+    "midday": "VETO",
     "evening": "Green"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "13:00"
    ],
-   "reason": "early window Green; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "reason": "early window Green; best block 07:00-13:00; early Green, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -792,9 +792,9 @@
    },
    "best_block": [
     "07:00",
-    "14:00"
+    "16:00"
    ],
-   "reason": "early window Green; best block 07:00-14:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "reason": "early window Green; best block 07:00-16:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -817,9 +817,9 @@
    },
    "best_block": [
     "07:00",
-    "14:00"
+    "13:00"
    ],
-   "reason": "early window Green; best block 07:00-14:00; early Green, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "reason": "early window Green; best block 07:00-13:00; early Green, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -833,18 +833,18 @@
   {
    "id": "emma-long",
    "name": "Emma Long \u2014 Lake Austin beach",
-   "status": "VETO",
+   "status": "Green",
    "status_window": "early",
    "by_window": {
-    "early": "VETO",
+    "early": "Green",
     "midday": "VETO",
     "evening": "Green"
    },
    "best_block": [
-    "10:00",
-    "14:00"
+    "07:00",
+    "13:00"
    ],
-   "reason": "early window VETO; best block 10:00-14:00; early VETO, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "reason": "early window Green; best block 07:00-13:00; early Green, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -858,6 +858,31 @@
   {
    "id": "deep-eddy",
    "name": "Deep Eddy Pool",
+   "status": "Green",
+   "status_window": "early",
+   "by_window": {
+    "early": "Green",
+    "midday": "Yellow",
+    "evening": "VETO"
+   },
+   "best_block": [
+    "07:00",
+    "17:00"
+   ],
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Yellow, evening VETO; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
+   "hazard_notice": "not checked",
+   "observed_at": "2026-12-03T07:00-06:00",
+   "valid_until": "2026-12-03T17:00-06:00",
+   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
+   "forecast_cell": {
+    "lat": 30.269077,
+    "lon": -97.78431
+   }
+  },
+  {
+   "id": "big-stacy-pool",
+   "name": "Big Stacy Pool",
    "status": "VETO",
    "status_window": "early",
    "by_window": {
@@ -876,31 +901,6 @@
    "valid_until": "2026-12-03T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
-    "lat": 30.269077,
-    "lon": -97.78431
-   }
-  },
-  {
-   "id": "big-stacy-pool",
-   "name": "Big Stacy Pool",
-   "status": "VETO",
-   "status_window": "early",
-   "by_window": {
-    "early": "VETO",
-    "midday": "Yellow",
-    "evening": "Green"
-   },
-   "best_block": [
-    "08:00",
-    "18:00"
-   ],
-   "reason": "early window VETO; best block 08:00-18:00; early VETO, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
-   "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
-   "hazard_notice": "not checked",
-   "observed_at": "2026-12-03T07:00-06:00",
-   "valid_until": "2026-12-03T17:00-06:00",
-   "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
-   "forecast_cell": {
     "lat": 30.24244,
     "lon": -97.753296
    }
@@ -912,14 +912,14 @@
    "status_window": "early",
    "by_window": {
     "early": "VETO",
-    "midday": "Yellow",
+    "midday": "VETO",
     "evening": "Green"
    },
    "best_block": [
-    "08:00",
+    "11:00",
     "18:00"
    ],
-   "reason": "early window VETO; best block 08:00-18:00; early VETO, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -937,14 +937,14 @@
    "status_window": "early",
    "by_window": {
     "early": "VETO",
-    "midday": "VETO",
-    "evening": "Green"
+    "midday": "Green",
+    "evening": "VETO"
    },
    "best_block": [
-    "11:00",
-    "14:00"
+    "09:00",
+    "17:00"
    ],
-   "reason": "early window VETO; best block 11:00-14:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "reason": "early window VETO; best block 09:00-17:00; early VETO, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -958,18 +958,18 @@
   {
    "id": "williamson-central-greenbelt",
    "name": "Williamson Creek Central Greenbelt",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
+    "early": "VETO",
     "midday": "VETO",
-    "evening": "VETO"
+    "evening": "Green"
    },
    "best_block": [
     "11:00",
-    "17:00"
+    "18:00"
    ],
-   "reason": "early window Green; best block 11:00-17:00; early Green, midday VETO, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -983,10 +983,10 @@
   {
    "id": "williamson-east-greenbelt",
    "name": "Williamson Creek East Greenbelt (Dove Springs)",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
+    "early": "VETO",
     "midday": "VETO",
     "evening": "Green"
    },
@@ -994,7 +994,7 @@
     "11:00",
     "18:00"
    ],
-   "reason": "early window Green; best block 11:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "reason": "early window VETO; best block 11:00-18:00; early VETO, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -1008,18 +1008,18 @@
   {
    "id": "onion-creek-greenbelt-playground",
    "name": "Onion Creek Greenbelt \u2014 by the playground (Onion Creek Dr.)",
-   "status": "Green",
+   "status": "VETO",
    "status_window": "early",
    "by_window": {
-    "early": "Green",
-    "midday": "VETO",
+    "early": "VETO",
+    "midday": "Green",
     "evening": "Green"
    },
    "best_block": [
-    "11:00",
+    "08:00",
     "18:00"
    ],
-   "reason": "early window Green; best block 11:00-18:00; early Green, midday VETO, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
+   "reason": "early window VETO; best block 08:00-18:00; early VETO, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-03T07:00-06:00",
@@ -1159,22 +1159,22 @@
  "input_rows": [
   {
    "lane": "weather-austin",
-   "sha256": "6abd9e072e4c0a123b3040c1cf5948c6c17c64c8fc15b0b01daada9a4982403f",
-   "fetched_at": "2026-12-03T13:47:07+00:00",
+   "sha256": "3be771d5c5ebe43f0da7699636fc77a0ab37fd5111884e008e72834c8593d6ba",
+   "fetched_at": "2026-12-03T14:17:06+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality bundle"
   },
   {
    "lane": "weather-places",
-   "sha256": "2eadf814439ee2921cb0ba1a0682026eafd8999a6a4e45eefc55453a0d95ff89",
-   "fetched_at": "2026-12-03T13:47:08+00:00",
+   "sha256": "5dfc6c2126a8ff419dfc2330aebbb97e3805013410640e49edbda0fdc5b67650",
+   "fetched_at": "2026-12-03T14:17:08+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality at each place's coordinates"
   }
  ],
  "_provenance": {
   "source_count": 2,
   "derived_from": [
-   "sha256:6abd9e072e4c0a123b3040c1cf5948c6c17c64c8fc15b0b01daada9a4982403f",
-   "sha256:2eadf814439ee2921cb0ba1a0682026eafd8999a6a4e45eefc55453a0d95ff89"
+   "sha256:3be771d5c5ebe43f0da7699636fc77a0ab37fd5111884e008e72834c8593d6ba",
+   "sha256:5dfc6c2126a8ff419dfc2330aebbb97e3805013410640e49edbda0fdc5b67650"
   ],
   "producer": "saulbanov/austin-heat tools/collect.py"
  }
