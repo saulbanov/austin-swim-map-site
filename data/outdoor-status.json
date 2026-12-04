@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:47:09-06:00",
+ "generated_at": "2026-12-04T15:31:36-06:00",
  "meaning": "heat and sun planning bands for a person at the place, from the hourly forecast and an assumed sun profile; not a water, access, or safety claim and never a creek flow colour",
  "date": "2026-12-04",
  "sunrise": "07:12",
@@ -394,7 +394,7 @@
     "07:00",
     "18:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 1/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-04T07:00-06:00",
@@ -419,7 +419,7 @@
     "07:00",
     "18:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 1/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-04T07:00-06:00",
@@ -469,7 +469,7 @@
     "07:00",
     "18:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 1/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-04T07:00-06:00",
@@ -817,9 +817,9 @@
    },
    "best_block": [
     "07:00",
-    "15:00"
+    "13:00"
    ],
-   "reason": "midday window Orange; best block 07:00-15:00; early Green, midday Orange, evening Green; peak heat band 2/4, UV band 2/4 for ordinary / full sun / 120 min",
+   "reason": "midday window Orange; best block 07:00-13:00; early Green, midday Orange, evening Green; peak heat band 2/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-04T07:00-06:00",
@@ -1119,7 +1119,7 @@
     "07:00",
     "18:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
+   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 1/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-04T07:00-06:00",
@@ -1159,22 +1159,22 @@
  "input_rows": [
   {
    "lane": "weather-austin",
-   "sha256": "6944a0ec8c7d4809688ffe5782d901238a663ea594cc0cf50ce5a5325d859fe8",
-   "fetched_at": "2026-12-04T20:47:06+00:00",
+   "sha256": "54f596247693a654d439aedcbc3d62c9ec17ae174fb5e4fb57996b2292a8aae9",
+   "fetched_at": "2026-12-04T21:17:05+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality bundle"
   },
   {
    "lane": "weather-places",
-   "sha256": "22839feabc1441e3e0131a4d6bfc629aea18eb0f72f0a2fe37a8f4f5646d681d",
-   "fetched_at": "2026-12-04T20:47:09+00:00",
+   "sha256": "3443e2f341a35c7763d50f2ba25d898b757703c55e9132df99a967f25cdd010b",
+   "fetched_at": "2026-12-04T21:31:36+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality at each place's coordinates"
   }
  ],
  "_provenance": {
   "source_count": 2,
   "derived_from": [
-   "sha256:6944a0ec8c7d4809688ffe5782d901238a663ea594cc0cf50ce5a5325d859fe8",
-   "sha256:22839feabc1441e3e0131a4d6bfc629aea18eb0f72f0a2fe37a8f4f5646d681d"
+   "sha256:54f596247693a654d439aedcbc3d62c9ec17ae174fb5e4fb57996b2292a8aae9",
+   "sha256:3443e2f341a35c7763d50f2ba25d898b757703c55e9132df99a967f25cdd010b"
   ],
   "producer": "saulbanov/austin-heat tools/collect.py"
  }
