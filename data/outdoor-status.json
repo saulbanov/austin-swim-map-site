@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07T13:47:27-06:00",
+ "generated_at": "2026-12-17T14:41:09-06:00",
  "meaning": "heat and sun planning bands for a person at the place, from the hourly forecast and an assumed sun profile; not a water, access, or safety claim and never a creek flow colour",
- "date": "2026-12-07",
- "sunrise": "07:14",
- "sunset": "17:30",
+ "date": "2026-12-17",
+ "sunrise": "07:21",
+ "sunset": "17:33",
  "places": [
   {
    "id": "twin-falls",
@@ -22,8 +22,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.242277,
@@ -47,8 +47,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.268902,
@@ -72,8 +72,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.268982,
@@ -97,8 +97,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.242373,
@@ -122,8 +122,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.269077,
@@ -147,8 +147,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.269077,
@@ -172,8 +172,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.375927,
@@ -197,8 +197,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.269077,
@@ -222,8 +222,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.269146,
@@ -247,8 +247,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.24244,
@@ -272,8 +272,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.24244,
@@ -297,8 +297,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.189095,
@@ -322,8 +322,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed; walk-in approach not scored",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.189095,
@@ -347,8 +347,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.162403,
@@ -372,8 +372,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.4028,
@@ -397,8 +397,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.6434,
@@ -422,8 +422,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.6434,
@@ -447,8 +447,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.000788,
@@ -472,8 +472,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.027304,
@@ -497,8 +497,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.89477,
@@ -522,8 +522,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.89477,
@@ -547,8 +547,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.868092,
@@ -572,8 +572,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.105398,
@@ -597,8 +597,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.32025,
@@ -622,8 +622,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.431704,
@@ -647,8 +647,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.864088,
@@ -672,8 +672,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.578436,
@@ -697,8 +697,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.707088,
@@ -722,8 +722,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.707088,
@@ -747,8 +747,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.707088,
@@ -772,8 +772,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.746931,
@@ -797,8 +797,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.402649,
@@ -822,8 +822,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.348923,
@@ -847,8 +847,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: lake beach or park: open shoreline assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.349031,
@@ -872,8 +872,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.269077,
@@ -897,8 +897,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.24244,
@@ -922,8 +922,8 @@
    "reason": "midday window Yellow; best block 07:00-18:00; early Green, midday Yellow, evening Green; peak heat band 1/4, UV band 2/4 for ordinary / full sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: City pool: open water and deck, no shade assumed from the record",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.24244,
@@ -947,8 +947,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.215473,
@@ -972,8 +972,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.21565,
@@ -997,8 +997,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.189041,
@@ -1022,8 +1022,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: creek context point, not a swimming entry: ordinary walk, mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.162321,
@@ -1047,8 +1047,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: no matching rule; household default",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.841753,
@@ -1072,8 +1072,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: no matching rule; household default",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.841753,
@@ -1097,8 +1097,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: no matching rule; household default",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 29.841753,
@@ -1122,8 +1122,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.027304,
@@ -1147,8 +1147,8 @@
    "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 90 min",
    "evidence": "Planning band \u00b7 profile basis: creek or spring pool: canopy typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
-   "observed_at": "2026-12-07T07:00-06:00",
-   "valid_until": "2026-12-07T17:00-06:00",
+   "observed_at": "2026-12-17T07:00-06:00",
+   "valid_until": "2026-12-17T17:00-06:00",
    "source": "https://open-meteo.com/ (forecast) \u00b7 NWS/OSHA heat-index and EPA UV bands",
    "forecast_cell": {
     "lat": 30.48117,
@@ -1159,22 +1159,22 @@
  "input_rows": [
   {
    "lane": "weather-austin",
-   "sha256": "82ca4ebd96a42b3b7bd679ca36039e516efbdb2db094f608551545906b31804e",
-   "fetched_at": "2026-12-07T19:47:24+00:00",
+   "sha256": "4e5be25a9993c1d04c47638655d99c279a80802a75d409d63b26c651c72480ae",
+   "fetched_at": "2026-12-17T20:41:08+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality bundle"
   },
   {
    "lane": "weather-places",
-   "sha256": "893123d332edece6954bc0bf8a6fb9099d964e7b6e69331161de2f8a761237f3",
-   "fetched_at": "2026-12-07T19:47:27+00:00",
+   "sha256": "7a6a050ff2bb02f092cc34e248b9ab196121769c5d710a7da08d3501bb519c6d",
+   "fetched_at": "2026-12-17T20:41:09+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality at each place's coordinates"
   }
  ],
  "_provenance": {
   "source_count": 2,
   "derived_from": [
-   "sha256:82ca4ebd96a42b3b7bd679ca36039e516efbdb2db094f608551545906b31804e",
-   "sha256:893123d332edece6954bc0bf8a6fb9099d964e7b6e69331161de2f8a761237f3"
+   "sha256:4e5be25a9993c1d04c47638655d99c279a80802a75d409d63b26c651c72480ae",
+   "sha256:7a6a050ff2bb02f092cc34e248b9ab196121769c5d710a7da08d3501bb519c6d"
   ],
   "producer": "saulbanov/austin-heat tools/collect.py"
  }
