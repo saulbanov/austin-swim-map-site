@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:17:09-06:00",
+ "generated_at": "2026-12-20T16:47:08-06:00",
  "meaning": "heat and sun planning bands for a person at the place, from the hourly forecast and an assumed sun profile; not a water, access, or safety claim and never a creek flow colour",
  "date": "2026-12-20",
  "sunrise": "07:23",
@@ -1038,13 +1038,13 @@
    "by_window": {
     "early": "Green",
     "midday": "Green",
-    "evening": "Green"
+    "evening": "VETO"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "17:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 60 min",
+   "reason": "midday window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: no matching rule; household default",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-20T07:00-06:00",
@@ -1063,13 +1063,13 @@
    "by_window": {
     "early": "Green",
     "midday": "Green",
-    "evening": "Green"
+    "evening": "VETO"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "17:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 60 min",
+   "reason": "midday window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: no matching rule; household default",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-20T07:00-06:00",
@@ -1088,13 +1088,13 @@
    "by_window": {
     "early": "Green",
     "midday": "Green",
-    "evening": "Green"
+    "evening": "VETO"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "17:00"
    ],
-   "reason": "midday window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 60 min",
+   "reason": "midday window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 0/4 for ordinary / mixed sun / 60 min",
    "evidence": "Planning band \u00b7 profile basis: no matching rule; household default",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-20T07:00-06:00",
@@ -1159,22 +1159,22 @@
  "input_rows": [
   {
    "lane": "weather-austin",
-   "sha256": "19bb3e6c2560d7cfad0c45d118a890927d26376d9875e5533ba39292f9a1d48a",
-   "fetched_at": "2026-12-20T22:17:07+00:00",
+   "sha256": "031366039a1e0f804b7d906fe557ca3f573bcf18180097a49698d51c859eabd4",
+   "fetched_at": "2026-12-20T22:47:07+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality bundle"
   },
   {
    "lane": "weather-places",
-   "sha256": "46e701a19f6bf24a4911a2eb935aa332aca4b6678b58f0085cd1cdbe3b54e618",
-   "fetched_at": "2026-12-20T22:17:08+00:00",
+   "sha256": "724e4a3532567a5bf7497d13f040c96970c65707c742544909b2ccd76cdbd3da",
+   "fetched_at": "2026-12-20T22:47:08+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality at each place's coordinates"
   }
  ],
  "_provenance": {
   "source_count": 2,
   "derived_from": [
-   "sha256:19bb3e6c2560d7cfad0c45d118a890927d26376d9875e5533ba39292f9a1d48a",
-   "sha256:46e701a19f6bf24a4911a2eb935aa332aca4b6678b58f0085cd1cdbe3b54e618"
+   "sha256:031366039a1e0f804b7d906fe557ca3f573bcf18180097a49698d51c859eabd4",
+   "sha256:724e4a3532567a5bf7497d13f040c96970c65707c742544909b2ccd76cdbd3da"
   ],
   "producer": "saulbanov/austin-heat tools/collect.py"
  }
