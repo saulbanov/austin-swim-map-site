@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:17:09-06:00",
+ "generated_at": "2026-12-21T08:47:11-06:00",
  "meaning": "heat and sun planning bands for a person at the place, from the hourly forecast and an assumed sun profile; not a water, access, or safety claim and never a creek flow colour",
  "date": "2026-12-21",
  "sunrise": "07:23",
@@ -488,13 +488,13 @@
    "by_window": {
     "early": "Green",
     "midday": "Green",
-    "evening": "Green"
+    "evening": "VETO"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "17:00"
    ],
-   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-21T07:00-06:00",
@@ -513,13 +513,13 @@
    "by_window": {
     "early": "Green",
     "midday": "Green",
-    "evening": "Green"
+    "evening": "VETO"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "17:00"
    ],
-   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-21T07:00-06:00",
@@ -538,13 +538,13 @@
    "by_window": {
     "early": "Green",
     "midday": "Green",
-    "evening": "Green"
+    "evening": "VETO"
    },
    "best_block": [
     "07:00",
-    "18:00"
+    "17:00"
    ],
-   "reason": "early window Green; best block 07:00-18:00; early Green, midday Green, evening Green; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
+   "reason": "early window Green; best block 07:00-17:00; early Green, midday Green, evening VETO; peak heat band 0/4, UV band 1/4 for ordinary / mixed sun / 120 min",
    "evidence": "Planning band \u00b7 profile basis: river reach or state park: partial shade typical but not recorded; mixed sun assumed",
    "hazard_notice": "not checked",
    "observed_at": "2026-12-21T07:00-06:00",
@@ -1159,22 +1159,22 @@
  "input_rows": [
   {
    "lane": "weather-austin",
-   "sha256": "543787e9f6828c2b3e0826ec9005a753077dc7c455683c976154690b3c775195",
-   "fetched_at": "2026-12-21T14:17:07+00:00",
+   "sha256": "4d878d1bfcf210a4ab5fc6ca4a824eece5133483fc1fb9ae35c61a98d533b2a1",
+   "fetched_at": "2026-12-21T14:47:09+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality bundle"
   },
   {
    "lane": "weather-places",
-   "sha256": "34989ac11586832f75adf449e0c3bef6875bfcd383a25f81ac95b5573fb3b970",
-   "fetched_at": "2026-12-21T14:17:09+00:00",
+   "sha256": "debd8b449cd3c3279665f9aca4c94373b1184ea4185ee3a1839386b9d09771fb",
+   "fetched_at": "2026-12-21T14:47:11+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality at each place's coordinates"
   }
  ],
  "_provenance": {
   "source_count": 2,
   "derived_from": [
-   "sha256:543787e9f6828c2b3e0826ec9005a753077dc7c455683c976154690b3c775195",
-   "sha256:34989ac11586832f75adf449e0c3bef6875bfcd383a25f81ac95b5573fb3b970"
+   "sha256:4d878d1bfcf210a4ab5fc6ca4a824eece5133483fc1fb9ae35c61a98d533b2a1",
+   "sha256:debd8b449cd3c3279665f9aca4c94373b1184ea4185ee3a1839386b9d09771fb"
   ],
   "producer": "saulbanov/austin-heat tools/collect.py"
  }
