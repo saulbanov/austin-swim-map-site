@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T07:17:13-06:00",
+ "generated_at": "2026-12-23T07:47:08-06:00",
  "meaning": "heat and sun planning bands for a person at the place, from the hourly forecast and an assumed sun profile; not a water, access, or safety claim and never a creek flow colour",
  "date": "2026-12-23",
  "sunrise": "07:24",
@@ -1159,22 +1159,22 @@
  "input_rows": [
   {
    "lane": "weather-austin",
-   "sha256": "d252fbbb9f62c9ccddb3e2c8e318634fc9b704f23cb659658f1d8505faed9e78",
-   "fetched_at": "2026-12-23T13:17:11+00:00",
+   "sha256": "88b5ea31882a19086a2cf2c168bd9fbeffc35e94167bad826e565bdfc834d086",
+   "fetched_at": "2026-12-23T13:47:06+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality bundle"
   },
   {
    "lane": "weather-places",
-   "sha256": "e9beb6309611e671566ed28412eb2e902ee29495efdbcf5165374b7769343e55",
-   "fetched_at": "2026-12-23T13:17:13+00:00",
+   "sha256": "088fe8f23ff2871c2d7f085b476698596f6d70e23dd2608a2b6086aa0c27d5ac",
+   "fetched_at": "2026-12-23T13:47:08+00:00",
    "source": "austin-heat collector: Open-Meteo forecast + air quality at each place's coordinates"
   }
  ],
  "_provenance": {
   "source_count": 2,
   "derived_from": [
-   "sha256:d252fbbb9f62c9ccddb3e2c8e318634fc9b704f23cb659658f1d8505faed9e78",
-   "sha256:e9beb6309611e671566ed28412eb2e902ee29495efdbcf5165374b7769343e55"
+   "sha256:88b5ea31882a19086a2cf2c168bd9fbeffc35e94167bad826e565bdfc834d086",
+   "sha256:088fe8f23ff2871c2d7f085b476698596f6d70e23dd2608a2b6086aa0c27d5ac"
   ],
   "producer": "saulbanov/austin-heat tools/collect.py"
  }
